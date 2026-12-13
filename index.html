@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edenia · Sala de Eventos Privados en Alcalá de Henares</title>
+  <meta
+    name="description"
+    content="Edenia, sala de eventos privados en Calle Juan Carlos I, Torre de la Garena (Alcalá de Henares). Aforo máximo 73 personas, horario de 10:00 a 05:00."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-v1">
+  <!-- Selector superior de versiones -->
+  <nav id="version-switcher" aria-label="Selector de diseño">
+    <div class="switcher-inner">
+      <span class="switcher-brand">EDENIA</span>
+      <div class="switcher-buttons" role="group" aria-label="Opciones visuales">
+        <button type="button" class="switcher-btn is-active" data-theme="theme-v1" aria-pressed="true">
+          1. Tropical Boho
+        </button>
+        <button type="button" class="switcher-btn" data-theme="theme-v2" aria-pressed="false">
+          2. Club &amp; Noche
+        </button>
+        <button type="button" class="switcher-btn" data-theme="theme-v3" aria-pressed="false">
+          3. Bento Moderno
+        </button>
+        <button type="button" class="switcher-btn" data-theme="theme-v4" aria-pressed="false">
+          4. VIP Esmeralda
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sitio estándar (visible en theme-v1 y theme-v2) -->
+  <main id="standard-site">
+    <!-- 1. Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Torre de la Garena · Alcalá de Henares</span>
+          <h1>Edenia</h1>
+          <p class="hero-subtitle">
+            Sala privada de eventos diseñada para celebraciones inolvidables.
+            Disfruta de un espacio exclusivo para hasta <strong>73 personas</strong> con horario amplio de
+            <strong>10:00 a 05:00 de la madrugada</strong>.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/34638143388"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary js-wa-direct"
+              data-wa-context="Hero"
+            >
+              Solicitar presupuesto por WhatsApp
+            </a>
+            <a href="#reserva" class="btn btn-secondary">Configurar reserva</a>
+          </div>
+          <p class="hero-note">
+            Presupuesto personalizado y sin compromiso adaptado a tu evento.
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/WhatsApp Image 2026-12-13 at 15.00.47 (4).jpeg"
+            alt="Salón principal de Edenia con barra de madera, lámparas de ratán y mural tropical Edén"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 y 3. Datos clave + Equipamiento y servicios (Bento Grid en theme-v3) -->
+    <div id="bento-showcase">
+      <!-- 2. Datos clave -->
+      <section class="section key-facts" id="datos-clave" aria-labelledby="datos-clave-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="datos-clave-title">Tu espacio privado, sin prisas</h2>
+            <p>Todo pensado para que tú y tus invitados disfrutéis con total comodidad y privacidad.</p>
+          </header>
+
+          <div class="facts-grid">
+            <article class="card fact-card bento-aforo">
+              <span class="fact-label">Aforo máximo</span>
+              <h3 class="fact-value">73 personas</h3>
+              <p>Capacidad ideal para cumpleaños, fiestas privadas, reuniones familiares y eventos de empresa.</p>
+            </article>
+
+            <article class="card fact-card bento-horario">
+              <span class="fact-label">Horario</span>
+              <h3 class="fact-value">10:00 - 05:00</h3>
+              <p>De 10:00 de la mañana a 05:00 de la madrugada para celebrar de día o hasta el amanecer.</p>
+            </article>
+
+            <article class="card fact-card bento-ubicacion">
+              <span class="fact-label">Ubicación</span>
+              <h3 class="fact-value">Torre de la Garena</h3>
+              <p>Calle Juan Carlos I, Torre de la Garena (Alcalá de Henares). Fácil acceso para tus invitados.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Equipamiento y servicios -->
+      <section class="section features" id="equipamiento" aria-labelledby="equipamiento-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="equipamiento-title">Equipamiento y servicios</h2>
+            <p>
+              Para consultar tarifas y disponibilidad, solicita tu presupuesto sin compromiso por WhatsApp.
+            </p>
+          </header>
+
+          <div class="features-grid">
+            <article class="card feature-block bento-equipamiento">
+              <span class="badge">Incluido con la sala</span>
+              <h3>Equipamiento incluido</h3>
+              <ul class="feature-list">
+                <li>Climatización completa en todo el local</li>
+                <li>Equipo de sonido listo para tu música</li>
+                <li>Cámaras refrigerantes, congelador y microondas</li>
+                <li>Mesas y sillas para organizar el espacio a tu gusto</li>
+                <li>Aseos independientes (masculino y femenino)</li>
+              </ul>
+            </article>
+
+            <article class="card feature-block feature-block--accent bento-servicios">
+              <span class="badge badge--gold">Opcional · Bajo presupuesto</span>
+              <h3>Servicios extra a medida</h3>
+              <p class="feature-intro">
+                ¿Prefieres olvidarte de la organización? Añade cualquiera de estos servicios bajo presupuesto:
+              </p>
+              <ul class="feature-list">
+                <li>Servicio de catering personalizado</li>
+                <li>Servicio de bebida para tu evento</li>
+                <li>Camareros profesionales</li>
+                <li>Decoración temática o ambiental</li>
+              </ul>
+              <a
+                href="https://wa.me/34638143388"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary js-wa-direct"
+                data-wa-context="Servicios extra"
+              >
+                Consultar opciones por WhatsApp
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 4. Galería -->
+    <section class="section gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="galeria-title">Descubre cada rincón de Edenia</h2>
+          <p>Barra iluminada, salón principal con mural tropical, altillo lounge y zona de aseos.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--wide">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.47 (4).jpeg"
+              alt="Vista amplia del salón principal de Edenia con mural Edén"
+              loading="lazy"
+            />
+            <figcaption>Salón principal y mural Edén</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.47 (1) (1).jpeg"
+              alt="Barra de madera iluminada con luz LED violeta y taburetes altos"
+              loading="lazy"
+            />
+            <figcaption>Barra con iluminación LED violeta</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.47 (3) (1).jpeg"
+              alt="Altillo lounge con banco naranja y celosía de madera retroiluminada"
+              loading="lazy"
+            />
+            <figcaption>Altillo lounge con banco naranja</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (5) (1).jpeg"
+              alt="Vista del altillo lounge hacia el ventanal y la planta principal"
+              loading="lazy"
+            />
+            <figcaption>Perspectiva desde el altillo</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (2) (1).jpeg"
+              alt="Zona de equipo de sonido, pantalla y escalera de acceso al altillo"
+              loading="lazy"
+            />
+            <figcaption>Sonido y acceso al altillo</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (6) (1).jpeg"
+              alt="Zona de bancos corridos, mesas altas y entrada acristalada"
+              loading="lazy"
+            />
+            <figcaption>Zona de mesas altas y bancos</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (7) (1).jpeg"
+              alt="Detalle de la barra, taburetes y escaleras"
+              loading="lazy"
+            />
+            <figcaption>Detalle de barra y plantas</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (8) (1).jpeg"
+              alt="Zona de barra junto al mural verde Edén"
+              loading="lazy"
+            />
+            <figcaption>Rincón tropical junto a la barra</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.48 (9).jpeg"
+              alt="Vista central del salón hacia la entrada y acceso a planta baja"
+              loading="lazy"
+            />
+            <figcaption>Amplitud de la sala principal</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/WhatsApp Image 2026-12-13 at 15.00.47 (2) (1).jpeg"
+              alt="Aseos masculino y femenino en planta baja"
+              loading="lazy"
+            />
+            <figcaption>Aseos en planta baja</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Formulario de reserva por WhatsApp -->
+    <section class="section booking" id="reserva" aria-labelledby="reserva-title">
+      <div class="container">
+        <div class="card booking-card">
+          <div class="booking-copy">
+            <span class="badge">Presupuesto sin compromiso</span>
+            <h2 id="reserva-title">Reserva tu fecha por WhatsApp</h2>
+            <p>
+              Indícanos los detalles de tu celebración y abriremos WhatsApp con el mensaje listo para enviarnos
+              tu consulta al <strong>638 143 388</strong>.
+            </p>
+            <ul class="booking-highlights">
+              <li>Respuesta rápida y trato directo</li>
+              <li>Sin tarifas cerradas: presupuesto adaptado a tu evento</li>
+              <li>Capacidad máxima de 73 personas · 10:00 a 05:00</li>
+            </ul>
+          </div>
+
+          <form id="whatsapp-booking-form" class="booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="event-date">Fecha del evento</label>
+                <input type="date" id="event-date" name="eventDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="event-type">Tipo de evento</label>
+                <select id="event-type" name="eventType" required>
+                  <option value="Cumpleaños">Cumpleaños</option>
+                  <option value="Fiesta privada">Fiesta privada</option>
+                  <option value="Evento de empresa">Evento de empresa</option>
+                  <option value="Reunión familiar">Reunión familiar</option>
+                  <option value="Otro evento">Otro evento</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="guest-count">Número estimado de invitados (máx. 73)</label>
+              <input
+                type="number"
+                id="guest-count"
+                name="guestCount"
+                min="1"
+                max="73"
+                placeholder="Ej. 45"
+                required
+              />
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend>Servicios extra bajo presupuesto (opcional)</legend>
+              <div class="checkbox-grid">
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="extras" value="Catering" />
+                  <span>Catering</span>
+                </label>
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="extras" value="Bebida" />
+                  <span>Bebida</span>
+                </label>
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="extras" value="Camareros" />
+                  <span>Camareros</span>
+                </label>
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="extras" value="Decoración" />
+                  <span>Decoración</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar consulta por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong class="footer-brand">Edenia · Sala de Eventos Privados</strong>
+          <p>Calle Juan Carlos I, Torre de la Garena (Alcalá de Henares)</p>
+        </div>
+        <div>
+          <p><strong>Horario:</strong> De 10:00 a 05:00 de la madrugada</p>
+          <p><strong>Aforo máximo:</strong> 73 personas</p>
+        </div>
+        <div class="footer-cta">
+          <a
+            href="https://wa.me/34638143388"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary js-wa-direct"
+            data-wa-context="Footer"
+          >
+            WhatsApp: 638 143 388
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Botón flotante WhatsApp -->
+  <a
+    href="https://wa.me/34638143388"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa js-wa-direct"
+    data-wa-context="Botón flotante"
+    aria-label="Contactar con Edenia por WhatsApp"
+  >
+    <span class="floating-wa-dot" aria-hidden="true"></span>
+    <span>WhatsApp · 638 143 388</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
