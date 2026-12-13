@@ -259,6 +259,7 @@ body.theme-v4 .switcher-btn.is-active {
   border-radius: var(--card-radius);
   box-shadow: var(--card-shadow);
   padding: 28px;
+  min-width: 0;
 }
 
 body.theme-v2 .card {
@@ -968,31 +969,64 @@ body.theme-v4 .hero-eyebrow {
 
 @media (max-width: 640px) {
   #standard-site {
-    padding-top: 96px;
+    padding-top: 84px;
   }
 
   .switcher-inner {
     padding: 8px 12px;
-    gap: 8px;
+    gap: 6px;
   }
 
   .switcher-buttons {
     width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
     justify-content: flex-start;
     gap: 6px;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .switcher-buttons::-webkit-scrollbar {
+    display: none;
   }
 
   .switcher-btn {
-    font-size: 0.72rem;
-    padding: 5px 9px;
+    font-size: 0.74rem;
+    padding: 6px 11px;
+    flex-shrink: 0;
+  }
+
+  .hero {
+    padding: 28px 0 44px;
+  }
+
+  .hero-grid {
+    gap: 24px;
+  }
+
+  .hero-actions .btn,
+  .map-card-footer .btn,
+  .footer-cta .btn,
+  .reviews-actions .btn {
+    width: 100%;
   }
 
   .section {
-    padding: 48px 0;
+    padding: 44px 0;
   }
 
   .card {
     padding: 20px;
+  }
+
+  .map-frame-wrap,
+  .map-frame-wrap iframe {
+    min-height: 240px;
+  }
+
+  .map-card-footer {
+    padding: 16px 20px;
   }
 
   .gallery-grid,
@@ -1003,6 +1037,10 @@ body.theme-v4 .hero-eyebrow {
 
   .gallery-item--wide {
     grid-column: span 1;
+  }
+
+  .site-footer {
+    padding: 32px 0 96px;
   }
 
   .floating-wa {
