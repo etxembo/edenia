@@ -2,7 +2,7 @@
   'use strict';
 
   var WA_PHONE = '34638143388';
-  var THEME_STORAGE_KEY = 'edenia_selected_theme';
+  var THEME_STORAGE_KEY = 'edenia_theme_v2';
   var VALID_THEMES = ['theme-v1', 'theme-v2', 'theme-v3', 'theme-v4'];
 
   function isMobileDevice() {
@@ -35,7 +35,7 @@
 
   function applyTheme(themeName) {
     if (VALID_THEMES.indexOf(themeName) === -1) {
-      themeName = 'theme-v1';
+      themeName = 'theme-v4';
     }
 
     VALID_THEMES.forEach(function (cls) {

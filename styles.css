@@ -162,58 +162,78 @@ body.theme-v3 h3 {
 }
 
 .switcher-inner {
-  max-width: 1200px;
+  max-width: 1160px;
   margin: 0 auto;
-  padding: 10px 16px;
+  padding: 10px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  flex-wrap: wrap;
 }
 
 .switcher-brand {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: 0.14em;
+  font-size: 1rem;
+  letter-spacing: 0.16em;
   color: var(--text);
 }
 
-.switcher-buttons {
-  display: flex;
+.switcher-palette {
+  display: inline-flex;
   align-items: center;
   gap: 8px;
-  flex-wrap: wrap;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  border: 1px solid var(--switcher-border);
+  background: rgba(128, 128, 128, 0.06);
+}
+
+.palette-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-muted);
+  opacity: 0.85;
 }
 
 .switcher-btn {
   appearance: none;
-  border: 1px solid var(--switcher-border);
-  background: transparent;
-  color: var(--text);
-  font-family: var(--font-body);
-  font-size: 0.8rem;
-  font-weight: 600;
-  padding: 6px 12px;
-  border-radius: 9999px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
   cursor: pointer;
-  transition: all 0.2s ease;
-  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  flex-shrink: 0;
 }
 
 .switcher-btn:hover {
-  border-color: var(--accent);
+  transform: scale(1.14);
 }
 
 .switcher-btn.is-active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #FFFFFF;
+  transform: scale(1.12);
+  border-color: var(--text);
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--accent);
 }
 
-body.theme-v4 .switcher-btn.is-active {
-  color: #0A1614;
+.swatch-v4 {
+  background: linear-gradient(135deg, #0A1614 45%, #D4AF37 55%);
+}
+
+.swatch-v1 {
+  background: linear-gradient(135deg, #F9F6F0 45%, #2D5A43 55%);
+  border-color: rgba(28, 40, 34, 0.3);
+}
+
+.swatch-v2 {
+  background: linear-gradient(135deg, #0C0A14 45%, #9333EA 55%);
+}
+
+.swatch-v3 {
+  background: linear-gradient(135deg, #F2F3F5 45%, #10B981 55%);
+  border-color: rgba(17, 19, 21, 0.28);
 }
 
 /* ==========================================================================
@@ -969,32 +989,16 @@ body.theme-v4 .hero-eyebrow {
 
 @media (max-width: 640px) {
   #standard-site {
-    padding-top: 84px;
+    padding-top: 56px;
   }
 
   .switcher-inner {
-    padding: 8px 12px;
-    gap: 6px;
-  }
-
-  .switcher-buttons {
-    width: 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    justify-content: flex-start;
-    gap: 6px;
-    padding-bottom: 2px;
-    scrollbar-width: none;
-  }
-
-  .switcher-buttons::-webkit-scrollbar {
-    display: none;
+    padding: 8px 16px;
   }
 
   .switcher-btn {
-    font-size: 0.74rem;
-    padding: 6px 11px;
-    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
   }
 
   .hero {

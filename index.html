@@ -16,24 +16,53 @@
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="theme-v1">
-  <!-- Selector superior de versiones -->
-  <nav id="version-switcher" aria-label="Selector de diseño">
+<body class="theme-v4">
+  <!-- Selector superior discreto de paleta -->
+  <nav id="version-switcher" aria-label="Selector de estilo">
     <div class="switcher-inner">
       <span class="switcher-brand">EDENIA</span>
-      <div class="switcher-buttons" role="group" aria-label="Opciones visuales">
-        <button type="button" class="switcher-btn is-active" data-theme="theme-v1" aria-pressed="true">
-          1. Tropical Boho
-        </button>
-        <button type="button" class="switcher-btn" data-theme="theme-v2" aria-pressed="false">
-          2. Club &amp; Noche
-        </button>
-        <button type="button" class="switcher-btn" data-theme="theme-v3" aria-pressed="false">
-          3. Bento Moderno
-        </button>
-        <button type="button" class="switcher-btn" data-theme="theme-v4" aria-pressed="false">
-          4. VIP Esmeralda
-        </button>
+      <div class="switcher-palette" role="group" aria-label="Paletas de color">
+        <span class="palette-icon" aria-hidden="true" title="Cambiar estilo">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="13.5" cy="6.5" r="1.5" />
+            <circle cx="17.5" cy="10.5" r="1.5" />
+            <circle cx="8.5" cy="7.5" r="1.5" />
+            <circle cx="6.5" cy="12.5" r="1.5" />
+            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+          </svg>
+        </span>
+        <button
+          type="button"
+          class="switcher-btn swatch-v4 is-active"
+          data-theme="theme-v4"
+          aria-pressed="true"
+          aria-label="VIP Esmeralda"
+          title="VIP Esmeralda"
+        ></button>
+        <button
+          type="button"
+          class="switcher-btn swatch-v1"
+          data-theme="theme-v1"
+          aria-pressed="false"
+          aria-label="Tropical Boho"
+          title="Tropical Boho"
+        ></button>
+        <button
+          type="button"
+          class="switcher-btn swatch-v2"
+          data-theme="theme-v2"
+          aria-pressed="false"
+          aria-label="Club &amp; Noche"
+          title="Club &amp; Noche"
+        ></button>
+        <button
+          type="button"
+          class="switcher-btn swatch-v3"
+          data-theme="theme-v3"
+          aria-pressed="false"
+          aria-label="Bento Moderno"
+          title="Bento Moderno"
+        ></button>
       </div>
     </div>
   </nav>
