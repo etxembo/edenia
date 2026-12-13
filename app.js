@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var WA_PHONE = '34638143388';
+  var WA_PHONE = '34614065043';
   var THEME_STORAGE_KEY = 'edenia_theme_v2';
   var VALID_THEMES = ['theme-v1', 'theme-v2', 'theme-v3', 'theme-v4'];
 
